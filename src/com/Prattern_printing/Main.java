@@ -5,7 +5,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Trangle s=new Trangle();
+//        Trangle s=new Trangle();
        // s.tranglePattren(5);  // it  method  print  tragle  patrran
 //        s.invertedTrangle(5);  //this qution is inverted trancle
 
@@ -20,5 +20,10 @@ public class Main {
 
 //        DiamondPattern d=new DiamondPattern();
 //        d.dimond(5);
+
+
+//        **********BUTTERFLY PATTERN*********
+        ButterflyStarPattern B= new ButterflyStarPattern();
+        B.butterFlay(7);
     }
 }
