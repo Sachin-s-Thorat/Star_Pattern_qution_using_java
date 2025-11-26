@@ -22,8 +22,14 @@ public class Main {
 //        d.dimond(5);
 
 
-//        **********BUTTERFLY PATTERN*********
-        ButterflyStarPattern B= new ButterflyStarPattern();
-        B.butterFlay(7);
+////        **********BUTTERFLY PATTERN*********
+//        ButterflyStarPattern B= new ButterflyStarPattern();
+//        B.butterFlay(7);
+
+        ///*************hollw ButterFly Pattern**********
+        HollowButterflyPattern h=new HollowButterflyPattern();
+        h.hollowButterFly(5);
+
+
     }
 }
